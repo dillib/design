@@ -1,0 +1,13 @@
+Add to your existing package.json dependencies:
+
+{
+  "dependencies": {
+    "react-router-dom": "^7.0.0",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0"
+  }
+}
+
+Then run: npm install
